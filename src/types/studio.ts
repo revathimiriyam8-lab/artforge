@@ -292,3 +292,4 @@ export interface SerializedProject {
 }
 // PR #018: `Point2D`, `VectorPrimitive`, `GradientStop`, `GradientConfig`
 // PR #019: `FloatingTransform`, `BackgroundConfig`, `GuideLine`, `GridConfig`
+// PR #020: `DockTab`, `WorkspaceLayout`, `ViewportTransform`, `HistoryEntry`
