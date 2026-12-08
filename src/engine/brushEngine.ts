@@ -535,3 +535,4 @@ export function renderBrushPreview(
   ctx.drawImage(buf, 0, 0);
   ctx.restore();
 }
+// PR #022: `getBrushTipCanvas`
