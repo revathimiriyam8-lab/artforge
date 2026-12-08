@@ -538,3 +538,4 @@ export function renderBrushPreview(
 // PR #022: `getBrushTipCanvas`
 // PR #023: `StrokeSession`, `beginStrokeSession`
 // PR #024: `stampInitialPoint`
+// PR #025: `continueStrokeSession`, `renderBrushPreview`
