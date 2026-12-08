@@ -1,3 +1,4 @@
+// PR #017: `ToolType`, `BrushCategory`, `BrushConfig`, `BlendMode`
 export type ToolType =
   | 'brush'
   | 'eraser'
