@@ -291,3 +291,4 @@ export interface SerializedProject {
   palettes?: ColorPalette[];
 }
 // PR #018: `Point2D`, `VectorPrimitive`, `GradientStop`, `GradientConfig`
+// PR #019: `FloatingTransform`, `BackgroundConfig`, `GuideLine`, `GridConfig`
