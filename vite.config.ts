@@ -43,3 +43,4 @@ export default defineConfig(() => {
     },
   };
 });
+// PR #014: `vite.config.ts` module
