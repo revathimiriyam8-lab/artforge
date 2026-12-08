@@ -1,3 +1,4 @@
+// PR #026: `createOffscreenCanvas`, `cloneCanvas`
 import {
   BackgroundConfig,
   FloatingTransform,
