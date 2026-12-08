@@ -1,0 +1,6 @@
+{
+  "name": "ArtForge",
+  "description": "Professional browser-based digital painting and illustration studio with layered HTML Canvas engine, custom brushes, color studio, and local project storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

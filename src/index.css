@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas-bg: #161517;
+  --color-panel-base: #211F22;
+  --color-panel-elevated: #2A272B;
+  --color-panel-hover: #332F35;
+  --color-panel-border: #3B373D;
+  --color-ink-primary: #F2EFE9;
+  --color-ink-secondary: #B5AEA6;
+  --color-ink-muted: #827B74;
+  --color-accent: #8B73E6;
+  --color-accent-hover: #9C87EE;
+  --color-accent-dim: rgba(139, 115, 230, 0.16);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #161517;
+    color: #F2EFE9;
+    font-family: var(--font-sans);
+    letter-spacing: 0.005em;
+  }
+
+  /* Custom refined studio scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #3F3B42;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #554F59;
+  }
+
+  /* Studio precision range sliders */
+  input[type="range"].studio-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: #3A363C;
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 13px;
+    height: 13px;
+    margin-top: -4.5px;
+    border-radius: 9999px;
+    background: #F2EFE9;
+    border: 2px solid #8B73E6;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+  }
+
+  input[type="range"].studio-slider:focus-visible {
+    outline: none;
+  }
+
+  input[type="range"].studio-slider:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 3px rgba(139, 115, 230, 0.4);
+  }
+}
+
+.checkerboard-bg {
+  background-color: #2c2a2e;
+  background-image:
+    linear-gradient(45deg, #3c393f 25%, transparent 25%),
+    linear-gradient(-45deg, #3c393f 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #3c393f 75%),
+    linear-gradient(-45deg, transparent 75%, #3c393f 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
+
+.checkerboard-sm {
+  background-color: #2c2a2e;
+  background-image:
+    linear-gradient(45deg, #434047 25%, transparent 25%),
+    linear-gradient(-45deg, #434047 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #434047 75%),
+    linear-gradient(-45deg, transparent 75%, #434047 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 0 4px, 4px -4px, -4px 0px;
+}
