@@ -640,3 +640,4 @@ export function exportDocumentToSvg(
   return lines.join('\n');
 }
 // PR #027: `getEffectiveLayerProps`, `drawDocumentBackground`
+// PR #028: `StrokeOverlay`, `compositeDocument`
