@@ -19,3 +19,5 @@ View your app in AI Studio: https://ai.studio/apps/77a92558-46f0-4bbd-9953-c89dc
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+<!-- ArtForge Local Setup [part 2/2] -->
