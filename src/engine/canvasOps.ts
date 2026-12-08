@@ -642,3 +642,4 @@ export function exportDocumentToSvg(
 // PR #027: `getEffectiveLayerProps`, `drawDocumentBackground`
 // PR #028: `StrokeOverlay`, `compositeDocument`
 // PR #029: `applySelectionClip`, `getSelectionBounds`
+// PR #030: `drawShapeOnContext`, `floodFillLayer`
