@@ -1,3 +1,4 @@
+// PR #013: `vite.config.ts` module
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
