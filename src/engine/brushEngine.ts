@@ -1,3 +1,4 @@
+// PR #021: `DEFAULT_BRUSH_PRESETS`
 import { BrushConfig, Point2D } from '../types/studio';
 import { clamp, hexToRgb } from '../utils/color';
 
