@@ -639,3 +639,4 @@ export function exportDocumentToSvg(
   lines.push(`</svg>`);
   return lines.join('\n');
 }
+// PR #027: `getEffectiveLayerProps`, `drawDocumentBackground`
