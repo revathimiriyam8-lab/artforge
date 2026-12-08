@@ -536,3 +536,4 @@ export function renderBrushPreview(
   ctx.restore();
 }
 // PR #022: `getBrushTipCanvas`
+// PR #023: `StrokeSession`, `beginStrokeSession`
