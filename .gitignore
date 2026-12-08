@@ -1,3 +1,4 @@
+# Dependencies & build artifacts
 node_modules/
 build/
 dist/
