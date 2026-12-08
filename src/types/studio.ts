@@ -290,3 +290,4 @@ export interface SerializedProject {
   grid: GridConfig;
   palettes?: ColorPalette[];
 }
+// PR #018: `Point2D`, `VectorPrimitive`, `GradientStop`, `GradientConfig`
