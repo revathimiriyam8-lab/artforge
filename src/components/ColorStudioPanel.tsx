@@ -740,3 +740,4 @@ export const ColorStudioPanel: React.FC<ColorStudioPanelProps> = ({
     </div>
   );
 };
+// PR #076: `ColorStudioPanel`
