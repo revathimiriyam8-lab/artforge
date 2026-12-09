@@ -820,3 +820,4 @@ export const StudioTopBar: React.FC<StudioTopBarProps> = ({
     </div>
   );
 };
+// PR #054: `StudioTopBar`
