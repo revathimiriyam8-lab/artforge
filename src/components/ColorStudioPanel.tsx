@@ -743,3 +743,4 @@ export const ColorStudioPanel: React.FC<ColorStudioPanelProps> = ({
 // PR #076: `ColorStudioPanel`
 // PR #077: `ColorStudioPanel`
 // PR #078: `ColorStudioPanel`
+// PR #079: `ColorStudioPanel`
