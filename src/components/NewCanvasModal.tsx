@@ -227,3 +227,4 @@ export const NewCanvasModal: React.FC<NewCanvasModalProps> = ({
     </div>
   );
 };
+// PR #090: `NewCanvasModal`
