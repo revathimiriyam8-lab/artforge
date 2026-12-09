@@ -118,3 +118,4 @@ export const ToolRail: React.FC<ToolRailProps> = ({
     </aside>
   );
 };
+// PR #061: `ToolRail`
