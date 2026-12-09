@@ -588,3 +588,4 @@ export function createStarterArtworkPaper(): SerializedProject {
 // PR #037: `saveCustomBrushes`, `loadCustomBrushes`, `savePalettes`
 // PR #038: `loadSavedPalettes`, `saveRecentColors`, `loadRecentColors`
 // PR #039: `saveWorkspaceLayout`, `loadWorkspaceLayout`, `loadImageToCanvas`
+// PR #040: `hydrateProjectCanvases`, `serializeCurrentProject`, `createStarterArtworkDusk`, `createStarterArtworkPaper`
