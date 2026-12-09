@@ -643,3 +643,4 @@ export function exportDocumentToSvg(
 // PR #028: `StrokeOverlay`, `compositeDocument`
 // PR #029: `applySelectionClip`, `getSelectionBounds`
 // PR #030: `drawShapeOnContext`, `floodFillLayer`
+// PR #031: `generateDocumentThumbnail`, `exportDocumentToSvg`
