@@ -585,3 +585,4 @@ export function createStarterArtworkPaper(): SerializedProject {
 }
 // PR #035: `DEFAULT_GRID_CONFIG`, `saveProjectToDb`, `loadProjectFromDb`
 // PR #036: `listProjectsFromDb`, `deleteProjectFromDb`, `getLastProjectId`
+// PR #037: `saveCustomBrushes`, `loadCustomBrushes`, `savePalettes`
