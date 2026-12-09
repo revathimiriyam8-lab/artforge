@@ -1964,3 +1964,4 @@ export default function App() {
     </div>
   );
 }
+// PR #094: `App`
