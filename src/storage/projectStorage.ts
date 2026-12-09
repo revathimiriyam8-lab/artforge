@@ -587,3 +587,4 @@ export function createStarterArtworkPaper(): SerializedProject {
 // PR #036: `listProjectsFromDb`, `deleteProjectFromDb`, `getLastProjectId`
 // PR #037: `saveCustomBrushes`, `loadCustomBrushes`, `savePalettes`
 // PR #038: `loadSavedPalettes`, `saveRecentColors`, `loadRecentColors`
+// PR #039: `saveWorkspaceLayout`, `loadWorkspaceLayout`, `loadImageToCanvas`
