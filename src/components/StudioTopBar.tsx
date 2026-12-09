@@ -824,3 +824,4 @@ export const StudioTopBar: React.FC<StudioTopBarProps> = ({
 // PR #055: `StudioTopBar`
 // PR #056: `StudioTopBar`
 // PR #057: `StudioTopBar`
+// PR #058: `StudioTopBar`
