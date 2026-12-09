@@ -1266,3 +1266,4 @@ export const CanvasViewport: React.FC<CanvasViewportProps> = ({
 // PR #072: `CanvasViewport`
 // PR #073: `CanvasViewport`
 // PR #074: `CanvasViewport`
+// PR #075: `CanvasViewport`
