@@ -930,3 +930,4 @@ export const SitePages: React.FC<SiteShellProps> = ({
 // PR #049: `SitePage`
 // PR #050: `SitePage`
 // PR #051: `SitePages`
+// PR #052: `SitePages`
