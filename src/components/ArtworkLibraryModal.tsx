@@ -367,3 +367,4 @@ export const ArtworkLibraryModal: React.FC<ArtworkLibraryModalProps> = ({
     </div>
   );
 };
+// PR #063: `ArtworkLibraryModal`
