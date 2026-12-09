@@ -262,3 +262,4 @@ export const DEFAULT_GRADIENT: GradientConfig = {
 };
 // PR #032: `RGB`, `HSV`, `clamp`, `hexToRgb`
 // PR #033: `rgbToHsv`, `hsvToRgb`, `hexToHsv`, `hsvToHex`
+// PR #034: `ColorHarmonySet`, `computeColorHarmonies`, `gradientToCss`, `createCanvasGradient`
