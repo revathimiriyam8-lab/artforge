@@ -167,3 +167,4 @@ export const ResizeCanvasModal: React.FC<ResizeCanvasModalProps> = ({
     </div>
   );
 };
+// PR #092: `ResizeCanvasModal`
