@@ -159,3 +159,4 @@ export const HistoryPanel: React.FC<HistoryPanelProps> = ({
     </div>
   );
 };
+// PR #084: `HistoryPanel`
