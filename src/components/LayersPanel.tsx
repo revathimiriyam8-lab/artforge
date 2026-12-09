@@ -464,3 +464,4 @@ export const LayersPanel: React.FC<LayersPanelProps> = ({
     </div>
   );
 };
+// PR #086: `LayersPanel`
