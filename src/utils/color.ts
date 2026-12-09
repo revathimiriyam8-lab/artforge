@@ -260,3 +260,4 @@ export const DEFAULT_GRADIENT: GradientConfig = {
     { id: 'stop-3', offset: 1, color: '#E3A45B' },
   ],
 };
+// PR #032: `RGB`, `HSV`, `clamp`, `hexToRgb`
