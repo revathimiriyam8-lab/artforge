@@ -336,3 +336,4 @@ const SliderRow: React.FC<SliderRowProps> = ({
   </div>
 );
 // PR #067: `BrushStudioPanel`
+// PR #068: `BrushStudioPanel`
