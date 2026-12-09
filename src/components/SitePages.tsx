@@ -925,3 +925,4 @@ export const SitePages: React.FC<SiteShellProps> = ({
     </div>
   );
 };
+// PR #047: `SitePage`
