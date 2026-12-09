@@ -583,3 +583,4 @@ export function createStarterArtworkPaper(): SerializedProject {
     grid: { ...DEFAULT_GRID_CONFIG },
   });
 }
+// PR #035: `DEFAULT_GRID_CONFIG`, `saveProjectToDb`, `loadProjectFromDb`
