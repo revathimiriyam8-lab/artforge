@@ -1,23 +1,60 @@
-<!-- ArtForge Studio Documentation [part 1/2] -->
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ArtForge
 
-# Run and deploy your AI Studio app
+A browser-based digital painting and illustration workspace.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/77a92558-46f0-4bbd-9953-c89dc70e49e7
+ArtForge provides creative tools for drawing, painting, editing, and organizing digital artwork through an interactive canvas environment.
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Digital drawing canvas.
+- Brush and eraser tools.
+- Brush size and opacity controls.
+- Color selection and palettes.
+- Shape and line tools.
+- Layer organization where supported.
+- Undo and redo.
+- Canvas zoom and navigation.
+- Artwork project management.
+- Image export.
 
+## Technology Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- HTML Canvas and browser graphics APIs
+- Express
+- Motion
+- Lucide React
 
-<!-- ArtForge Local Setup [part 2/2] -->
+## Installation
+
+```bash
+git clone https://github.com/revathimiriyam8-lab/artforge.git
+cd artforge
+npm install
+npm run dev
+```
+
+## Development Commands
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+## Workflow
+
+Create a canvas, select drawing tools, configure brushes, create artwork, organize layers, and export the finished illustration.
+
+## Development Notes
+
+Large canvases and complex artwork can require substantial browser memory. Save projects regularly and maintain separate backups of important work.
+
+## License
+
+See the repository license for usage and distribution terms.
